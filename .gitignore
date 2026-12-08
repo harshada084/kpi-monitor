@@ -1,0 +1,9 @@
+# secrets
+.env
+# environment and cache
+.venv/
+__pycache__/
+# raw data and database
+data/raw/*
+!data/raw/.gitkeep
+db/*.duckdb*
